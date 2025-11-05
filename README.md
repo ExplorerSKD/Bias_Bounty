@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🏆 BiasBounty - AI Bias Detection Platform
 
 <div align="center">
@@ -425,3 +426,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 **Built with ❤️ for a more equitable AI future**
 
 </div>
+=======
+# Bias_Bounty
+“AI isn’t just code — it decides who gets hired, treated, or trusted. BiasBounty makes sure it decides fairly.”
+>>>>>>> f286ad10588c818759bf4d79d46cbc726c6378ba
